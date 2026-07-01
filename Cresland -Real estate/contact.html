@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Cresland</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- PAGE LOADER -->
+  <div class="page-loader" id="pageLoader">
+    <svg class="loader-city" viewBox="0 0 940 640" xmlns="http://www.w3.org/2000/svg">
+      <circle class="loader-sun" cx="510" cy="95" r="38"/>
+      <circle class="loader-sun-halo" cx="510" cy="95" r="60"/>
+      <rect class="loader-bldg loader-bldg-1" x="40" y="330" width="120" height="280"/>
+      <rect class="loader-bldg loader-bldg-2" x="220" y="190" width="140" height="420"/>
+      <rect class="loader-bldg loader-bldg-3" x="370" y="250" width="190" height="360"/>
+      <rect class="loader-bldg loader-bldg-4" x="600" y="220" width="140" height="390"/>
+      <rect class="loader-ground" x="0" y="608" width="940" height="10"/>
+    </svg>
+    <div class="loader-text">Cresland</div>
+    <div class="loader-bar"><span></span></div>
+</div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Cres<span>land</span></a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="dropdown">
+          <a href="#">Listing</a>
+          <ul class="dropdown-menu">
+            <li><a href="property-listings.html">Property Listings</a></li>
+</ul>
+</li>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+</ul>
+      <a href="contact.html" class="btn btn-gold nav-cta">Get in Touch</a>
+      <div class="nav-toggle"><span></span><span></span><span></span></div>
+</div>
+</nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a> <span>/</span> Contact</div>
+      <h1 data-aos="fade-up">Contact <em>Us</em></h1>
+</div>
+</div>
+
+  <!-- CONTACT SECTION -->
+  <section>
+    <div class="container">
+      <div class="section-header center" data-aos="fade-up">
+        <span class="section-label">Contact Us Now</span>
+        <h2 class="section-title">Get in Touch <em>With</em> Cresland <em>Team</em></h2>
+        <div class="divider"></div>
+        <p class="section-sub">Our team of property experts is available to answer your questions, schedule viewings, and guide you through your real estate journey.</p>
+</div>
+
+      <!-- INFO CARDS -->
+      <div class="grid-3" style="margin-bottom:60px;">
+        <div class="contact-info-card" data-aos="fade-up" data-delay="0.1">
+          <div class="contact-info-text">
+            <h5>Email Address</h5>
+            <p>info@Cresland.com</p>
+</div>
+</div>
+        <div class="contact-info-card" data-aos="fade-up" data-delay="0.2">
+          <div class="contact-info-text">
+            <h5>Phone Number</h5>
+            <p>+91 9864532834</p>
+</div>
+</div>
+        <div class="contact-info-card" data-aos="fade-up" data-delay="0.3">
+          <div class="contact-info-text">
+            <h5>Working Hours</h5>
+            <p>Mon – Fri: 9 AM – 6 PM<br />Sat – Sun: 10 AM – 4 PM</p>
+</div>
+</div>
+</div>
+
+      <!-- FORM + INFO -->
+      <div class="grid-2-1" style="gap:60px;align-items:start;">
+        <!-- FORM -->
+        <div data-aos="fade-right">
+          <span class="section-label">Send Message</span>
+          <h3 style="font-family:var(--font-display);font-size:36px;font-weight:500;margin-bottom:32px;">We'd Love to <em style="color:var(--gold);font-style:italic;">Hear</em> from You</h3>
+          <form class="contact-form">
+            <div class="form-row">
+              <div class="form-group" >
+                <label>First Name</label>
+                <input type="text" placeholder="John" />
+</div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Doe" />
+</div>
+</div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Email Address*</label>
+                <input type="email" class="form-control" placeholder="you@email.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.(?:com|net|org|in|io|edu|gov|info|biz)$" onkeydown="var v=this.value;if(/^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.(?:com|net|org|in|io|edu|gov|info|biz)$/.test(v) && event.key.length===1 && !event.ctrlKey && !event.metaKey){event.preventDefault();this.setCustomValidity('No extra characters after .com');this.reportValidity();}else{this.setCustomValidity('');}" autocomplete="email" required>
+
+</div>
+              <div class="form-group">
+                <label>Phone Number*</label>
+                <input type="tel" name="phone" placeholder="Phone Number *" maxlength="10" minlength="10" pattern="[0-9]{10}" inputmode="numeric" oninput="this.value=this.value.replace(/[^0-9]/g,'')" required>
+
+</div>
+</div>
+            <div class="form-group">
+              <label>Subject</label>
+              <select>
+                <option value="">Select a subject...</option>
+                <option>Property Inquiry</option>
+                <option>Buying/Selling Land</option>
+                <option>Land Enquiry</option>
+                <option>Property Listing</option>
+                
+</select>
+</div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Tell us how we can help you..."></textarea>
+</div>
+            <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;padding:16px;">Send Message</button>
+</form>
+</div>
+
+        <!-- INFO COLUMN -->
+        <div data-aos="fade-left">
+          <span class="section-label">Our Office</span>
+          <h3 style="font-family:var(--font-display);font-size:36px;font-weight:500;margin-bottom:24px;">Visit Our <em style="color:var(--gold);font-style:italic;">Office</em></h3>
+          <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:32px;margin-bottom:28px;">
+            <div class="footer-contact-item contact-icon-row" style="margin-bottom:20px;">
+              <div class="c-icon"><svg viewBox="0 0 24 24" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+            <div>
+                <strong style="color:black;font-size:17px;display:block;margin-bottom:4px;">Office Address</strong>
+                <span style="color:black;font-size:17px;">No 16, 4th Avenue, Builders Street<br />Chennai</span>
+</div>
+</div>
+            <div class="footer-contact-item contact-icon-row" style="margin-bottom:20px;">
+              <div class="c-icon"><svg viewBox="0 0 24 24" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+            <div>
+                <strong style="color:black;font-size:17px;display:block;margin-bottom:4px;">Phone</strong>
+                <span style="color:black;font-size:17px;">+91 9864532834</span>
+</div>
+</div>
+            <div class="footer-contact-item contact-icon-row" style="margin-bottom:20px;">
+              <div class="c-icon"><svg viewBox="0 0 24 24" stroke-width="2"><path d="M4 4h16v16H4z"></path><path d="M22 6l-10 7L2 6"></path></svg></div>
+            <div>
+                <strong style="color:black;font-size:17px;display:block;margin-bottom:4px;">Email</strong>
+                <span style="color:black;font-size:17px;">info@Cresland.com</span>
+</div>
+</div>
+            <div class="footer-contact-item contact-icon-row">
+              <div class="c-icon"><svg viewBox="0 0 24 24" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+            <div>
+                <strong style="color:black;font-size:17px;display:block;margin-bottom:4px;">Working Hours</strong>
+                <span style="color: black;font-size:17px;">Mon – Fri: 9 AM – 6 PM<br />Sat – Sun: 10 AM – 4 PM</span>
+</div>
+</div>
+</div>
+
+          <!-- SOCIAL -->
+          
+            
+</div>
+</div>
+</div>
+</div>
+</section>
+
+  <!-- FAQ SNIPPET -->
+  <section class="on-dark" style="background:var(--dark2);padding:100px 0;">
+    <div class="container">
+      <div class="grid-2-1" style="gap:60px;align-items:start;">
+        <div data-aos="fade-right">
+          <span class="section-label">Frequently Asked Questions</span>
+          <h2 class="section-title">Got Questions? <em>We</em> Have <em>Answers</em></h2>
+          <div class="divider"></div>
+          <p class="section-sub" style="margin-bottom:32px;">Find answers to common questions about our services, pricing, and process.</p>
+          <a href="faqs.html" class="btn btn-outline">View All FAQs</a>
+</div>
+        <div data-aos="fade-left">
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question">What services does Cresland offer? <span class="faq-icon">+</span></button>
+              <div class="faq-answer"><div class="faq-answer-inner">We specialize in property buying, selling, renting, and management, offering tailored solutions to meet your needs.</div></div>
+</div>
+            <div class="faq-item">
+              <button class="faq-question">How can I list my property with Cresland? <span class="faq-icon">+</span></button>
+              <div class="faq-answer"><div class="faq-answer-inner">Simply contact our team or use our online submission form. We'll guide you through every step of the process.</div></div>
+</div>
+            <div class="faq-item">
+              <button class="faq-question">How do I schedule a property viewing? <span class="faq-icon">+</span></button>
+              <div class="faq-answer"><div class="faq-answer-inner">You can book a viewing directly through our website or by contacting the listed agent for the property.</div></div>
+</div>
+            <div class="faq-item">
+              <button class="faq-question">Does Cresland assist with financing? <span class="faq-icon">+</span></button>
+              <div class="faq-answer"><div class="faq-answer-inner">Yes, we work with trusted financial partners to help you secure loans or mortgages at competitive rates.</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+ 
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Cres<span>land</span></a>
+          <p>Discover homes that match your style and needs — only with Cresland's expert real estate solutions.</p>
+          <div class="footer-social">
+            <a href="#">f</a><a href="#">in</a><a href="#">tw</a><a href="#">yt</a>
+</div>
+</div>
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="property-listings.html">Listings</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Disclaimer</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Cookies</a></li>
+</ul>
+</div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <div class="footer-contact-item contact-icon-row">
+            <div class="c-icon"><svg viewBox="0 0 24 24" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+            <div>No 16, 4th Avenue, Builders Street<br />Chennai</div>
+</div>
+          <div class="footer-contact-item contact-icon-row">
+            <div class="c-icon"><svg viewBox="0 0 24 24" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+            <div>+91 9864532834</div>
+</div>
+          <div class="footer-contact-item contact-icon-row">
+            <div class="c-icon"><svg viewBox="0 0 24 24" stroke-width="2"><path d="M4 4h16v16H4z"></path><path d="M22 6l-10 7L2 6"></path></svg></div>
+            <div>info@Cresland.com</div>
+</div>
+</div>
+</div>
+      <div class="footer-bottom">
+        <span>© 2026 Cresland. All rights reserved.</span>
+        <div style="display:flex;gap:20px;"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+</div>
+</div>
+</footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
